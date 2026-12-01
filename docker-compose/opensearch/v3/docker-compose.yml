@@ -3,7 +3,7 @@
 
 services:
   opensearch:
-    image: opensearchproject/opensearch:3.8.0@sha256:bcc1797519726ceb6d651d4a3e60b7c30da91793914a8dfe75fd441d4f641509
+    image: opensearchproject/opensearch:3.10.0@sha256:02d6d6e40c820ae08233b60540aa5d3d9364d64e2dc724e38d6c8c794879b2a0
     environment:
       - discovery.type=single-node
       - cluster.routing.allocation.disk.threshold_enabled=false
