@@ -25,7 +25,7 @@ require (
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674
 	github.com/jaegertracing/jaeger-idl v0.14.0
 	github.com/kr/pretty v0.3.1
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/open-telemetry/opentelemetry-collector-contrib/connector/spanmetricsconnector v0.166.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/kafkaexporter v0.166.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/prometheusexporter v0.166.0
