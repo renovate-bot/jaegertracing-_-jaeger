@@ -3,7 +3,7 @@
 
 services:
   clickhouse:
-    image: clickhouse/clickhouse-server:26.8.52@sha256:5304fbd26be42d54d18413cb4f15c30c11cbd5e400e9ecb26f8f3c68502a855a
+    image: clickhouse/clickhouse-server:26.8.76@sha256:3aaf0caa693307e5ca94343823afd24d0f3f518eddf1b3ecf887c6283e396ea2
     networks:
       - backend
     environment:
