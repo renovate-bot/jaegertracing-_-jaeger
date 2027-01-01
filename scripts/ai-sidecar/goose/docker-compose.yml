@@ -56,7 +56,7 @@ services:
   # mcp-proxy sits where a deployment's ingress would: Goose reaches Jaeger's
   # MCP endpoint only through it, so its log shows what Goose sends.
   mcp-proxy:
-    image: httpd:2.4.67@sha256:2a7deaaaf357261a1dffcb8fc725f4aaba2af95fbde1a40a68bca7cb0f03594e
+    image: httpd:2.4.72@sha256:1d8c9f08f254f0c26dd44956602919754ee47cc82290f6ab57ea8b89ee9490fc
     volumes:
       - "./httpd.conf:/usr/local/apache2/conf/httpd.conf:ro"
     ports: ["127.0.0.1:16690:80"]
